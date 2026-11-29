@@ -1558,5 +1558,29 @@
     "date_envoi": "2026-11-28",
     "candidature_preparee": true,
     "contact_email": null
+  },
+  {
+    "url": "https://www.hellowork.com/fr-fr/emplois/85804726.html",
+    "titre": "Directeur des Systèmes d'Information Data & IA Groupe",
+    "entreprise": "Anjac Health & Beauty",
+    "date_envoi": "2026-11-29",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://portfoliojobs.partechpartners.com/companies/vsora/jobs/100396646-directeur-des-systemes-d-information-dsi-chief-ai-officer",
+    "titre": "Directeur des Systèmes d'Information (DSI) - Chief AI Officer",
+    "entreprise": "VSORA",
+    "date_envoi": "2026-11-29",
+    "candidature_preparee": true,
+    "contact_email": "jobs@vsora.com"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/directeur-des-systemes-d-information-hf-reference-2026-2424772/",
+    "titre": "Directeur des systèmes d'information",
+    "entreprise": "Agence de l'eau Seine-Normandie",
+    "date_envoi": "2026-11-29",
+    "candidature_preparee": true,
+    "contact_email": null
   }
 ]
