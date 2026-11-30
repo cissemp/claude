@@ -1582,5 +1582,29 @@
     "date_envoi": "2026-11-29",
     "candidature_preparee": true,
     "contact_email": null
+  },
+  {
+    "url": "https://www.welcometothejungle.com/fr/companies/suez/jobs/chief-technology-and-product-officer-ctpo-m-w-x_nanterre",
+    "titre": "Chief Technology and Product Officer (CTPO)",
+    "entreprise": "SUEZ",
+    "date_envoi": "2026-11-30",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://jobs.makesense.org/fr/jobs/orientation-durable-directeurrice-des-systemes-dinformation-dsi-certif-pro-3hKOp4wrS6ucxGR59sDY",
+    "titre": "Directeur / Directrice des Systemes d'Information (DSI)",
+    "entreprise": "Certif Pro (recrutement par Orientation Durable)",
+    "date_envoi": "2026-11-30",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://jobs.lever.co/theodo/0a0fa3b1-454a-4d7e-b3c9-aca4e58a0e9b",
+    "titre": "CTO - Theodo Data & AI",
+    "entreprise": "Theodo Data & AI",
+    "date_envoi": "2026-11-30",
+    "candidature_preparee": true,
+    "contact_email": null
   }
 ]
