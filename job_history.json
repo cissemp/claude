@@ -1606,5 +1606,21 @@
     "date_envoi": "2026-11-30",
     "candidature_preparee": true,
     "contact_email": null
+  },
+  {
+    "url": "https://careers.ratpdev.com/fr/annonce/3364251-directeur-du-systeme-dinformation-dsi-adjoint-fh-75012-paris",
+    "titre": "Directeur des Systemes d'Information (DSI) Adjoint F/H",
+    "entreprise": "RATP Dev",
+    "date_envoi": "2026-12-01",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/directeur-delegue-data---ia-hf---communaute-d-agglomeration-paris-saclay-reference-O091260715000906/",
+    "titre": "Directeur delegue DATA - IA H/F",
+    "entreprise": "Communaute d'agglomeration Paris-Saclay",
+    "date_envoi": "2026-12-01",
+    "candidature_preparee": true,
+    "contact_email": null
   }
 ]
