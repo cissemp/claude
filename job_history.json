@@ -1622,5 +1622,21 @@
     "date_envoi": "2026-12-01",
     "candidature_preparee": true,
     "contact_email": null
+  },
+  {
+    "url": "https://www.wizbii.com/company/bouygues/job/directeur-executif-data-ia-f-h",
+    "titre": "Directeur Exécutif DATA & IA F/H",
+    "entreprise": "Bouygues Telecom",
+    "date_envoi": "2026-12-03",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://www.wizbii.com/company/bouygues/job/directeur-transformation-digitale-f-h-1",
+    "titre": "Directeur Transformation Digitale F/H",
+    "entreprise": "Bouygues (filiere Equipements)",
+    "date_envoi": "2026-12-03",
+    "candidature_preparee": true,
+    "contact_email": null
   }
 ]
