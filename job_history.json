@@ -1638,5 +1638,29 @@
     "date_envoi": "2026-12-03",
     "candidature_preparee": true,
     "contact_email": null
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2430386/",
+    "titre": "Directeur des systèmes d'information (DSI)",
+    "entreprise": "Caisse de Garantie du Logement Locatif Social (CGLLS)",
+    "date_envoi": "2026-12-04",
+    "candidature_preparee": true,
+    "contact_email": "claude.bonacossa@cglls.fr"
+  },
+  {
+    "url": "https://espace-emploi.agefiph.fr/jobs/21554294",
+    "titre": "Director Consultant — frog Data Driven CX",
+    "entreprise": "Capgemini (frog / Capgemini Invent)",
+    "date_envoi": "2026-12-04",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://www.hellowork.com/fr-fr/emplois/82086291.html",
+    "titre": "Directeur de Business Unit Data & IA",
+    "entreprise": "Client Skaelia (cabinet de conseil Data & IA)",
+    "date_envoi": "2026-12-04",
+    "candidature_preparee": true,
+    "contact_email": null
   }
 ]
