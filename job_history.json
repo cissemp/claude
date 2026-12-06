@@ -1678,5 +1678,29 @@
     "date_envoi": "2026-12-05",
     "candidature_preparee": true,
     "contact_email": null
+  },
+  {
+    "url": "https://tietalent.com/fr/jobs/p-83534/paris-chief-data-officer",
+    "titre": "Chief Data Officer",
+    "entreprise": "CXG",
+    "date_envoi": "2026-12-06",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://www.welcometothejungle.com/fr/companies/alvarez-marsal-france/jobs/senior-director-digital-technology-services_paris",
+    "titre": "(Senior) Director, Digital & Technology Services",
+    "entreprise": "Alvarez & Marsal France",
+    "date_envoi": "2026-12-06",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-de-departement-ingenierie-digitale-fh---le-de-france-mobilites-reference-O075260627000017/",
+    "titre": "Chef de département ingénierie digitale F/H",
+    "entreprise": "Île-de-France Mobilités",
+    "date_envoi": "2026-12-06",
+    "candidature_preparee": true,
+    "contact_email": null
   }
 ]
