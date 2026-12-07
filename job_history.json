@@ -1702,5 +1702,45 @@
     "date_envoi": "2026-12-06",
     "candidature_preparee": true,
     "contact_email": null
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/adjoint-au-chef-du-departement-intelligence-artificielle-dnas-l-etat-responsable-du-pole-produits-i-hf-reference-2026-2354784/",
+    "titre": "Adjoint au chef du département Intelligence artificielle dans l'État, responsable du pôle Produits I H/F",
+    "entreprise": "DINUM (Direction interministérielle du numérique)",
+    "date_envoi": "2026-12-07",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://jobs.lever.co/theodo/3d3aa57b-8cdc-4cc1-b9e5-8ae479849e75",
+    "titre": "Directeur de projets Data IA",
+    "entreprise": "Theodo (Theodo Data & AI)",
+    "date_envoi": "2026-12-07",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://www.wizbii.com/company/collective-work/job/directeur-de-projets-data-ia-h-f-cdi",
+    "titre": "Directeur de Projets Data & IA (H/F) - CDI",
+    "entreprise": "Collective.work",
+    "date_envoi": "2026-12-07",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://www.welcometothejungle.com/fr/companies/trustpair/jobs/head-of-data-h-f_paris",
+    "titre": "Head of Data (H/F)",
+    "entreprise": "Trustpair",
+    "date_envoi": "2026-12-07",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://welcometothejungle.com/fr/companies/jus-mundi/jobs/head-of-data-ai-llm-nlp_paris",
+    "titre": "Head of Data & AI | LLM - NLP",
+    "entreprise": "Jus Mundi",
+    "date_envoi": "2026-12-07",
+    "candidature_preparee": true,
+    "contact_email": null
   }
 ]
