@@ -1742,5 +1742,29 @@
     "date_envoi": "2026-12-07",
     "candidature_preparee": true,
     "contact_email": null
+  },
+  {
+    "url": "https://www.safran-group.com/jobs/france/massy/directeur-trice-performance-transformation-dsi-sed-fh-191578",
+    "titre": "Directeur-trice Performance et Transformation DSI SED F/H",
+    "entreprise": "Safran Electronics & Defense",
+    "date_envoi": "2026-12-08",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://www.michaelpage.fr/job-detail/responsable-informatique-fh/ref/jn-112026-7155462",
+    "titre": "Responsable informatique (F/H)",
+    "entreprise": "Client confidentiel secteur industriel - recrutement par Michael Page",
+    "date_envoi": "2026-12-08",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/dgefp---directeur-de-projets-si---inclusion-et-reseau-pour-l-emploi-hf-reference-2026-2341844/",
+    "titre": "Directeur de projets SI - Inclusion et reseau pour l'emploi (H/F)",
+    "entreprise": "DGEFP - Delegation Generale a l'Emploi et a la Formation Professionnelle",
+    "date_envoi": "2026-12-08",
+    "candidature_preparee": true,
+    "contact_email": "dgefp.mrh@emploi.gouv.fr"
   }
 ]
