@@ -1766,5 +1766,21 @@
     "date_envoi": "2026-12-08",
     "candidature_preparee": true,
     "contact_email": "dgefp.mrh@emploi.gouv.fr"
+  },
+  {
+    "url": "https://freehire.me/jobs/cdi-directeur-trice-des-systemes-d-informations-ami-paris-kiezjcxf",
+    "titre": "Directeur(trice) des Systemes d'Informations",
+    "entreprise": "AMI Paris",
+    "date_envoi": "2026-12-09",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://careers.bsport.io/jobs/5455022-head-of-data",
+    "titre": "Head of Data",
+    "entreprise": "bsport",
+    "date_envoi": "2026-12-09",
+    "candidature_preparee": true,
+    "contact_email": null
   }
 ]
