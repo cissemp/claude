@@ -1798,5 +1798,29 @@
     "date_envoi": "2026-12-10",
     "candidature_preparee": true,
     "contact_email": null
+  },
+  {
+    "url": "https://www.michaelpage.fr/job-detail/directeur-de-projets-si-amoa-transformation-hf/ref/jn-122026-7161953",
+    "titre": "Directeur de Projets SI, AMOA & Transformation (H/F)",
+    "entreprise": "Client confidentiel secteur public & intérêt général — recrutement par Michael Page",
+    "date_envoi": "2026-12-11",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://www.michaelpage.fr/job-detail/directeur-adjoint-des-systemes-dinformation-fh/ref/jn-112026-7154018",
+    "titre": "Directeur Adjoint des Systèmes d'Information (F/H)",
+    "entreprise": "Client confidentiel secteur public — recrutement par Michael Page",
+    "date_envoi": "2026-12-11",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-33322/",
+    "titre": "Directeur (trice) Technique / CDO (DSI) H/F",
+    "entreprise": "DGAFP — Ministère de l'Économie et des Finances",
+    "date_envoi": "2026-12-11",
+    "candidature_preparee": true,
+    "contact_email": "emilie.roman@finances.gouv.fr"
   }
 ]
