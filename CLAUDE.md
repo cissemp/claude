@@ -33,7 +33,7 @@ Toutes deux : environnement cloud « Default » (`env_0126uyhFzMfoEZ7JREybwfSp`)
 
 ## Job Scanner IT — règles validées
 
-**Horaire** : cron `30 6 * * *` en UTC = 7h30 Paris l'hiver, 8h30 l'été. L'API accepte maintenant le préfixe `CRON_TZ=Europe/Paris` : passer à `CRON_TZ=Europe/Paris 30 7 * * *` éviterait le changement manuel aux changements d'heure (pas encore fait).
+**Horaire** : `CRON_TZ=Europe/Paris 30 7 * * *` = 7h30 heure de Paris toute l'année, changements d'heure compris (depuis le 12/12/2026 ; avant : `30 6 * * *` en UTC, à corriger à la main deux fois par an).
 
 **Brief de recherche** : postes DSI, CDO, Directeur/Responsable IA, VP Technology / IT Director, Directeur Transformation Digitale ; niveau Codir / N-1 DG ; priorité Énergie / Utilities / Industrie, ouvert aux grands groupes et ETI ; Île-de-France uniquement ; CDI uniquement ; 5 offres max, classées par % d'adéquation.
 
