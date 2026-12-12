@@ -1822,5 +1822,29 @@
     "date_envoi": "2026-12-11",
     "candidature_preparee": true,
     "contact_email": "emilie.roman@finances.gouv.fr"
+  },
+  {
+    "url": "https://espace-emploi.agefiph.fr/candidat/offres/offre-d-emploi-directeur-de-projet-data-et-intelligence-artificielle-h-f-paris-ile-de-france-banque-finance-assurances-cdi-21592173",
+    "titre": "Directeur de Projets IA & Cloud F/H",
+    "entreprise": "AG2R La Mondiale",
+    "date_envoi": "2026-12-12",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://www.hellowork.com/fr-fr/emplois/86374735.html",
+    "titre": "Technical Director – BU CTO (H/F)",
+    "entreprise": "Valtech",
+    "date_envoi": "2026-12-12",
+    "candidature_preparee": true,
+    "contact_email": null
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2432852/",
+    "titre": "Directeur du Numérique H/F",
+    "entreprise": "CY Cergy Paris Université",
+    "date_envoi": "2026-12-12",
+    "candidature_preparee": true,
+    "contact_email": "recrutement@cyu.fr"
   }
 ]
