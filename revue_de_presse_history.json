@@ -1,191 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "theme": "Actualités Internationales",
-    "titre": "Serbie : explosion meurtrière dans une usine d'explosifs",
-    "url": "https://www.france24.com/fr/europe/20261212-serbie-explosions-usine-explosifs-environ-300-bless%C3%A9s-belgrade"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités Internationales",
-    "titre": "UE : 22e paquet de sanctions contre la Russie",
-    "url": "https://fr.euronews.com/2026/12/11/banques-sportifs-soldats-les-pays-de-lue-approuve-un-22e-paquet-de-sanctions-contre-la-rus"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités Internationales",
-    "titre": "Cuba : Washington étudierait une option militaire",
-    "url": "https://en.apa.az/america/trump-may-launch-military-operation-against-cuba-by-year-end-541780"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités France",
-    "titre": "Budget : le gouvernement Lecornu survit à deux motions de censure",
-    "url": "https://www.publicsenat.fr/actualites/politique/sebastien-lecornu-survit-aux-premieres-motions-de-censure-deposees-sur-le-budget-2027-de-la-securite-sociale"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités France",
-    "titre": "Cyberattaque contre la direction générale du Trésor",
-    "url": "https://www.lejdd.fr/Societe/apres-le-fisc-la-direction-generale-du-tresor-a-son-tour-victime-dune-cyberattaque-191172"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités France",
-    "titre": "Santé et Travail : des applications ministérielles touchées",
-    "url": "https://incyber.org/article/cyberattaque-ministere-travail-sante/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "République de Guinée",
-    "titre": "CRIEF : Alpha Condé et Vincent Bolloré cités à comparaître",
-    "url": "https://guineematin.com/2026/12/11/guinee-alpha-conde-et-vincent-bollore-cites-a-comparaitre-devant-la-crief/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "République de Guinée",
-    "titre": "Conakry : chantier de la corniche Hamdallaye-Sonfonia",
-    "url": "https://afreeque.com/fr/news/la-guinee-lance-un-chantier-de-1-165-milliards-gnf-sur-la-corniche-de-conakry"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Énergie & ENEDIS",
-    "titre": "Enedis : nouveau contrat d'injection pour les petits producteurs",
-    "url": "https://lenergeek.com/2026/12/11/enedis-contrat-injection-36-kva-janvier-2027"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Énergie & ENEDIS",
-    "titre": "Électricité : 190 €/MWh en moyenne ce 12 décembre",
-    "url": "https://selectra.info/energie/actualites/prix-electricite/2026-12-12"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "OpenAI lance GPT-6.3 Astra",
-    "url": "https://www.boursorama.com/bourse/actualites/openai-devoile-gpt-6-3-astra-afin-de-rester-dans-la-course-face-a-anthropic-50671403c8465f64a129a9467ff4e30d"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "Karman lève 320 millions de dollars",
-    "url": "https://gladiacteur.com/karman-leve-320-millions-de-dollars-pour-refroidir-les-centres-de-donnees-sans/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "French Tech : 54 millions d'euros levés cette semaine",
-    "url": "https://www.maddyness.com/2026/12/11/les-startups-francaises-ont-leve-54-millions-deuros-cette-semaine/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités Internationales",
-    "titre": "Ukraine : Trump annonce deux courtes trêves",
-    "url": "https://www.europe1.fr/international/guerre-en-ukraine-donald-trump-annonce-deux-treves-de-courte-duree-1256456"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités Internationales",
-    "titre": "Belgique : le gouvernement De Wever tombe",
-    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-belge-faute-daccord-sur-le-budget-AJYN36WY4ZA5NL7T46POKBLGT4/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités Internationales",
-    "titre": "Colombie : quatre suspects après l'attaque contre le président",
-    "url": "https://www.ouest-france.fr/monde/colombie/en-colombie-quatre-suspects-ont-ete-arretes-apres-lattaque-au-drone-visant-le-president-abelardo-de-la-espriella-ed358d7c-b62f-4aec-9168-347de03f5ce5"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités Internationales",
-    "titre": "Birmanie : 1 450 migrants expulsés de Malaisie",
-    "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/la-birmanie-accueille-1450-migrants-renvoyes-de-malaisie-ZDZIF52IJVHNFJJJFRQONNNWWM/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités France",
-    "titre": "Budget : nouveau 49.3 sur les recettes de l'État",
-    "url": "https://www.ici.fr/infos/politique/budget-le-gouvernement-declenche-une-troisieme-fois-l-article-49-3-sur-le-volet-recettes-du-budget-de-l-etat-4582651"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités France",
-    "titre": "Manifestations pour « débrancher CNews »",
-    "url": "https://www.franceinfo.fr/economie/medias/des-manifestations-organisees-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi_8326710.html"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Actualités France",
-    "titre": "Mayotte : Marine Le Pen centre sa visite sur l'immigration",
-    "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/a-mayotte-le-pen-denonce-un-accaparemment-par-le-nombre-des-migrants-comoriens-XV2VLV6TAZBSBCA46BNO7RKYCE/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "République de Guinée",
-    "titre": "Simandou 2040 : la BAD sollicitée",
-    "url": "https://beninwebtv.com/guinee-simandou-2040-financement-bad-325-sous-projets/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "République de Guinée",
-    "titre": "Port de Conakry : la surtaxe de congestion supprimée",
-    "url": "https://mosaiqueguinee.com/2026/12/port-autonome-de-conakry-trafic-en-hausse-temps-dattente-des-navires-reduit-et-surtaxe-sur-les-conteneurs-supprimee-ogd/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "République de Guinée",
-    "titre": "Sénatoriales : mise en garde contre l'achat de voix",
-    "url": "https://mosaiqueguinee.com/2026/12/senatoriales-du-20-decembre-la-dge-met-en-garde-contre-lachat-de-voix-et-brandit-la-menace-judiciaire-communique/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "République de Guinée",
-    "titre": "Handball : le bronze africain pour la Guinée",
-    "url": "https://www.afrik.com/can-feminine-de-handball-2026-la-guinee-domine-la-rd-congo-et-s-offre-le-bronze"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Énergie & ENEDIS",
-    "titre": "Nucléaire : EDF décide d'investir dans six EPR2",
-    "url": "https://lenergeek.com/2026/12/11/edf-epr2-six-reacteurs-investissement-10-decembre-2026/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Énergie & ENEDIS",
-    "titre": "EPR2 : études lancées pour huit réacteurs de plus",
-    "url": "https://www.ici.fr/auvergne-rhone-alpes/isere-38/creys-mepieu/nouveaux-reacteurs-nucleaires-sur-le-site-de-creys-malville-edf-lance-les-premieres-etudes-4929740"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Énergie & ENEDIS",
-    "titre": "Finlande : les foyers prioritaires sur les data centers",
-    "url": "https://maccus.fr/en/finland-data-centers-grid/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "WhatsApp ferme la porte aux agents IA tiers",
-    "url": "https://www.dawan.africa/news/meta-blocks-rival-ai-assistants-from-whatsapp-from-14-december"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "Sécurité de l'IA : un institut financé par l'industrie à l'étude",
-    "url": "https://www.yahoo.com/news/politics/articles/white-house-weighs-industry-backed-204714348.html"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "Bill Gates alerte sur les cyberattaques par IA",
-    "url": "https://fr.cryptonomist.ch/2026/12/12/gates-avertit-en-2027-les-cyberattaques-utilisant-lia-pourraient-avoir-lieu-chaque-semaine/"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "OpenAI repousse son premier appareil",
-    "url": "https://s2pmag.ch/actualite-high-tech-du-12-decembre-2026-openai-reporte-son-premier-appareil-connecte-proton-defie-les-geants-de-lia-et-la-suisse-fait-face-a-une-vague-de-cyberattaques/"
-  },
-  {
     "date": "2026-12-18",
     "theme": "Actualités Internationales",
     "titre": "ONU : le Conseil de sécurité toujours divisé sur le successeur de Guterres",
@@ -976,5 +790,131 @@
     "theme": "IT & Intelligence Artificielle",
     "titre": "Inde : consultation sur la régulation de l'IA",
     "url": "https://www.etvbharat.com/en/technology/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-enn26122407713"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Actualités Internationales",
+    "titre": "Tchad : 56 soldats tués par Boko Haram",
+    "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Actualités Internationales",
+    "titre": "Liban : le Hezbollah bloque l'accès à l'aéroport de Beyrouth",
+    "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Actualités Internationales",
+    "titre": "Irak : forces de sécurité en alerte maximale",
+    "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Actualités Internationales",
+    "titre": "Détroit d'Ormuz : cinq pétroliers en feu, selon l'Iran",
+    "url": "http://french.xinhuanet.com/20261226/8f87a06fcb534b138147d8f4064435d1/c.html"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Actualités Internationales",
+    "titre": "Cuba : des avions militaires américains déployés en Floride",
+    "url": "https://www.lalibre.be/international/amerique/2026/12/26/donald-trump-a-t-il-pris-sa-decision-concernant-cuba-un-deploiement-militaire-americain-intrigue-SD4NADVEXREV3BVUZA6DJHWH3Y/"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Actualités France",
+    "titre": "Meurthe-et-Moselle : une adolescente de 15 ans toujours introuvable",
+    "url": "https://www.france24.com/fr/info-en-continu/20261226-meurthe-et-moselle-l-adolescente-disparue-toujours-introuvable-poursuite-des-recherches-dimanche"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Actualités France",
+    "titre": "Cyberattaque contre le cabinet d'avocats Darrois",
+    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Actualités France",
+    "titre": "Le rappeur Maes interpellé au Maroc",
+    "url": "https://www.france24.com/fr/info-en-continu/20261226-le-rappeur-maes-suspect%C3%A9-d-avoir-commandit%C3%A9-des-assassinats-interpell%C3%A9-au-maroc"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Actualités France",
+    "titre": "Pantin : le suspect mis en examen et placé en détention provisoire",
+    "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/bebes-defenestres-a-pantin-le-suspect-presente-a-un-juge-d-instruction-3471698.html"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Actualités France",
+    "titre": "Cancer du pancréas : la patiente Valérie Paecht retire sa plainte",
+    "url": "https://sante.ouest-france.fr/medicament/cest-le-plus-beau-cadeau-de-noel-valerie-paecht-salue-lacces-accelere-au-rasonque-contre-le-cancer-du-pancreas-et-retire-sa-plainte-2b26f7b8-002d-11f2-a58a-82dd8596aa49"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "République de Guinée",
+    "titre": "Routes : au moins 16 morts et 37 blessés en trois jours",
+    "url": "https://www.guinee360.com/26/12/2026/fetes-de-fin-dannee-16-morts-et-37-blesses-sur-les-routes-le-gouvernement-appelle-a-la-prudence/"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "République de Guinée",
+    "titre": "Politique : le député Abdoulaye Kourouma réclame un remaniement",
+    "url": "https://www.africaguinee.com/abdoulaye-kourouma-reclame-un-remaniement-90-des-ministres-nont-pas-leur-place/"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "République de Guinée",
+    "titre": "CAN de minifootball : le Premier ministre appelle à la mobilisation",
+    "url": "https://www.guinee7.com/2026/12/26/can-de-minifootball-2027-amadou-oury-bah-sonne-la-mobilisation-generale/"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "République de Guinée",
+    "titre": "Sangarédi : la CBG offre un concert géant",
+    "url": "https://guineenews.org/2026/12/26/sangaredi-la-cbg-offre-un-concert-geant-a-la-population-ppur-les-fetes-de-fin-dannee/"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Énergie & ENEDIS",
+    "titre": "Compteurs : les contrôles des gestionnaires de réseau encadrés",
+    "url": "https://lenergeek.com/2026/12/26/compteurs-electricite-gaz-agrement-agents-constat/"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Énergie & ENEDIS",
+    "titre": "Italie : environ 44 GW attribués pour garantir l'électricité de 2028",
+    "url": "https://lenergeek.com/2026/12/26/italie-terna-enchere-capacite-2028-batteries-44-gw/"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Énergie & ENEDIS",
+    "titre": "Irlande : Statkraft vend 343 MW de renouvelables",
+    "url": "https://lenergeek.com/2026/12/26/statkraft-irlande-cession-renouvelables-343-mw-bedrock/"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Énergie & ENEDIS",
+    "titre": "Efficacité énergétique : Dametis reprend les actifs de Metron",
+    "url": "https://lenergeek.com/2026/12/25/dametis-metron-reprise-actifs-efficacite-energetique/"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "IT & Intelligence Artificielle",
+    "titre": "SK hynix lance la production de masse de la mémoire HBM4E",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "IT & Intelligence Artificielle",
+    "titre": "États-Unis : des élus sortants accélèrent les centres de données pour l'IA",
+    "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "IT & Intelligence Artificielle",
+    "titre": "Le Cambodge adopte sa stratégie nationale pour l'IA 2026-2030",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/cambodia-approves-2026-2030-national-ai-strategy-to-boost-economy"
   }
 ]
