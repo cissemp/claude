@@ -1,143 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "theme": "Actualités Internationales",
-    "titre": "ONU : le Conseil de sécurité toujours divisé sur le successeur de Guterres",
-    "url": "https://fr.euronews.com/2026/12/17/le-conseil-de-securite-de-lonu-toujours-divise-sur-le-successeur-de-guterres"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Actualités Internationales",
-    "titre": "Syrie : Israël tue quatre casques bleus népalais de l'ONU",
-    "url": "https://fr.euronews.com/2026/12/17/israel-tue-quatre-casques-bleus-nepalais-de-lonu-en-syrie-dans-une-frappe-qualifiee-daccid"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Actualités Internationales",
-    "titre": "Ukraine : frappes russes meurtrières sur Zaporijjia et Kharkiv",
-    "url": "https://fr.euronews.com/2026/12/17/frappes-meurtrieres-russes-sur-zaporijjia-et-kharkiv-attaque-ukrainienne-sur-riazan"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Actualités Internationales",
-    "titre": "États-Unis : le Congrès passe outre le veto de Trump sur l'affaire Epstein",
-    "url": "https://fr.euronews.com/2026/12/17/etats-unis-le-congres-vote-pour-passer-outre-au-veto-de-trump-sur-epstein"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Actualités France",
-    "titre": "Affaire des assistants du MoDem : François Bayrou à nouveau relaxé en appel",
-    "url": "https://fr.euronews.com/2026/12/17/affaire-des-assistants-parlementaires-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Actualités France",
-    "titre": "Manifestations du 19 décembre : un dispositif massif annoncé",
-    "url": "https://fr.euronews.com/2026/12/17/manifestations-du-19-decembre-le-ministere-de-linterieur-annonce-un-dispositif-massif"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Actualités France",
-    "titre": "Réseaux sociaux : la France veut les interdire aux moins de 15 ans dès avril",
-    "url": "https://fr.euronews.com/2026/12/17/france-veut-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-des-avril"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Actualités France",
-    "titre": "Eau potable : la CJUE condamne la France pour les nitrates",
-    "url": "https://fr.euronews.com/2026/12/17/la-cjue-condamne-la-france-en-raison-de-concentrations-excessives-en-nitrates-dans-leau-po"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Actualités France",
-    "titre": "Hommage national à Ginette Kolinka : Macron appelle à « combattre en bloc » l'antisémitisme",
-    "url": "https://fr.euronews.com/2026/12/17/hommage-a-ginette-kolinka-le-rn-passe-outre-la-demande-de-sa-famille"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "République de Guinée",
-    "titre": "Guinée-Bénin : Doumbouya et Wadagni scellent un partenariat stratégique à Conakry",
-    "url": "https://guineenews.org/2026/12/17/guinee-benin-les-presidents-doumbouya-et-wadagni-scellent-un-nouveau-partenariat-strategique-a-conakry/"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "République de Guinée",
-    "titre": "Conakry-Moscou : mines, transports et jeunesse au cœur de la coopération",
-    "url": "https://guineenews.org/2026/12/17/axe-conakry-moscou-les-mines-les-transports-et-la-jeunesse-au-coeur-dun-nouvel-elan-de-cooperation/"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "République de Guinée",
-    "titre": "Les États généraux du climat des affaires lancés à Conakry",
-    "url": "https://guineenews.org/2026/12/17/guinee-les-etats-generaux-du-climat-des-affaires-officiellement-lances-a-conakry-pour-batir-une-economie-plus-attractive-et-inclusive/"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "République de Guinée",
-    "titre": "Sénatoriales : les magistrats se forment à la Cour suprême, scrutin le 20 décembre",
-    "url": "https://guineenews.org/2026/12/17/senatoriales-en-guinee-les-magistrats-se-forment-a-la-cour-supreme-a-trois-jours-du-scrutin/"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "République de Guinée",
-    "titre": "Réseaux sociaux : la HAC promet de poursuivre les fauteurs de troubles, même à l'étranger",
-    "url": "https://guineenews.org/2026/12/17/derives-sur-les-reseaux-sociaux-la-hac-promet-de-traquer-les-fauteurs-de-troubles-meme-a-letranger/"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Énergie & ENEDIS",
-    "titre": "Pétrole : les cours montent, les attaques de tankers ravivent les craintes d'offre",
-    "url": "https://fr.euronews.com/2026/12/17/prix-du-petrole-en-hausse-attaques-de-tankers-ravivent-les-craintes-doffre"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Énergie & ENEDIS",
-    "titre": "La BCE relève ses taux pour la troisième fois en 2026 face au choc énergétique",
-    "url": "https://fr.euronews.com/2026/12/17/la-bce-releve-ses-taux-pour-la-troisieme-fois-en-2026-face-au-choc-energetique"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Énergie & ENEDIS",
-    "titre": "Dunkerque : les factures d'énergie contribueraient au futur four d'ArcelorMittal",
-    "url": "https://lenergeek.com/2026/12/17/qui-finance-les-650-millions-du-four-de-dunkerque/"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "Énergie & ENEDIS",
-    "titre": "Géothermie : Fervo obtient un engagement de prêt de 4,48 Md€",
-    "url": "https://lenergeek.com/2026/12/17/fervo-geothermie-cape-station-pret-gigawatt/"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "L'UE inflige 1,91 Md€ d'amende à TikTok",
-    "url": "https://fr.euronews.com/2026/12/17/lue-inflige-191-milliard-damende-a-tiktok-et-impose-une-refonte-de-ses-fonctions-addictive"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "Google paiera 935 M€ et laissera les écoles désactiver l'IA après l'action de la FTC",
-    "url": "https://fr.euronews.com/2026/12/17/google-paiera-935-m-et-permettra-aux-ecoles-de-desactiver-lia-apres-action-de-la-ftc"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "Mistral AI publie en préversion les poids de Mistral 5 Flash et Nano",
-    "url": "https://www.actuia.com/veille/2026-12-17/"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "Samsung plus que triple son investissement dans les puces au Texas",
-    "url": "https://fr.euronews.com/2026/12/17/samsung-plus-que-triple-son-investissement-dans-les-puces-au-texas-a-1236-milliards"
-  },
-  {
-    "date": "2026-12-18",
-    "theme": "IT & Intelligence Artificielle",
-    "titre": "KIME lève 5,8 M€ pour aider les marques à être recommandées par les assistants d'IA",
-    "url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/"
-  },
-  {
     "date": "2026-12-22",
     "theme": "Actualités Internationales",
     "titre": "Serbie : Eurojust rejoint l'enquête sur l'explosion de Barič",
@@ -1594,5 +1456,137 @@
     "theme": "IT & Intelligence Artificielle",
     "titre": "Alibaba lance Qwen-Image-3.5",
     "url": "https://nglobenews.com/en/article/china-alibaba-qwen-image-3-5-launch-2026-12-30"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Actualités Internationales",
+    "titre": "Iran : nouvelles frappes américaines et israéliennes",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/les-etats-unis-et-israel-frappent-l-iran-dans-une-escalade-majeure-de-la-guerre-vieille-de-dix-mois-0af6316b1cd751f84bf81dad0d8e18f0"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Actualités Internationales",
+    "titre": "Iran : le sort du Guide suprême reste inconnu",
+    "url": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Actualités Internationales",
+    "titre": "Cachemire : au moins 72 morts dans des avalanches",
+    "url": "https://www.rte.ie/news/world/2027/0101/1604478-kashmir-avalanche-toll/"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Actualités Internationales",
+    "titre": "Ukraine : la trêve du Nouvel An est terminée",
+    "url": "https://www.lessentiel.lu/fr/story/conflit-russie-ukraine-fin-la-treve-du-nouvel-an-alerte-aux-missiles-a-kiev-777902872998"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Actualités Internationales",
+    "titre": "RDC : un mois de trêve humanitaire dans l'Est",
+    "url": "https://actualite.cd/2027/01/01/treve-humanitaire-dans-lest-de-la-rdc-lua-appelle-les-parties-respecter-leurs"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Actualités France",
+    "titre": "Tempête Éric : cinq blessés, dont deux graves",
+    "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-cinq-blesses-des-foyers-prives-delectricite-les-landes-et-la-gironde-en-vigilance-rouge-e9bceec4-066a-11f2-8d15-f9bf5d599aa3"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Actualités France",
+    "titre": "Nuit du Nouvel An : 821 véhicules incendiés",
+    "url": "https://actu17.fr/faits-divers/nuit-du-nouvel-an-821-vehicules-incendies-552-interpellations-et-50-blesses-parmi-les-forces-de-l-ordre.html"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Actualités France",
+    "titre": "Annemasse : une femme tuée à l'arme blanche",
+    "url": "https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Actualités France",
+    "titre": "SNCF : les billets TGV Inoui augmentent de 1,5 % en moyenne",
+    "url": "https://mistertravel.news/2027/01/01/sncf-les-billets-de-tgv-inoui-augmentent-de-15-en-2027/"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Actualités France",
+    "titre": "Loups : jusqu'à 285 abattages autorisés en 2027",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/jusqu-a-21-des-loups-en-france-pourront-etre-abattus-en-2027-65165cced968d42467db2d3860c79d1b"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "République de Guinée",
+    "titre": "Bauxite : les exportations soumises à des quotas annuels",
+    "url": "https://guineenews.org/2027/01/01/guinee-les-exportations-de-bauxite-desormais-soumises-a-des-quotas-annuels-decret/"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "République de Guinée",
+    "titre": "Armée : plusieurs militaires promus",
+    "url": "https://guineenews.org/2027/01/01/armee-plusieurs-militaires-promus-a-des-grades-superieurs/"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "République de Guinée",
+    "titre": "Kankan : 371 condamnations à la prison ferme en 2026",
+    "url": "https://guineenews.org/2027/01/01/kankan-371-condamnations-a-la-prison-ferme-sur-541-dossiers-juges-en-2026/"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "République de Guinée",
+    "titre": "Axe Boffa-Boké : deux jeunes tués dans un accident de moto",
+    "url": "https://guineenews.org/2027/01/02/axe-boffa-boke-deux-jeunes-tues-et-deux-autres-grievement-blesses-dans-un-accident/"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "République de Guinée",
+    "titre": "Boffa : un pêcheur tué en mer",
+    "url": "https://guineematin.com/2027/01/01/boffa-un-pecheur-tue-dans-une-collision-entre-un-navire-et-une-pirogue-a-koukoude/"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Énergie & ENEDIS",
+    "titre": "Enedis : 550 000 foyers privés d'électricité vendredi à 19h",
+    "url": "https://actu.orange.fr/france/tempete-eric-550-000-foyers-prives-d-electricite-dans-le-nord-ouest-de-la-france-l-express-via-6medias-CNT000002uk9Xg.html"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Énergie & ENEDIS",
+    "titre": "Gaz européen : environ 130 % de hausse en 2026",
+    "url": "https://finance.yahoo.com/energy/articles/europe-gas-jumps-fresh-iran-102447431.html"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Énergie & ENEDIS",
+    "titre": "Bangladesh : la centrale nucléaire de Rooppur franchit une étape",
+    "url": "https://www.dhakatribune.com/bangladesh/power-energy/429312/rooppur-supplies-national-grid-uninterrupted-for"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "IT & Intelligence Artificielle",
+    "titre": "OpenAI : Codex envoyait du code malgré le refus des utilisateurs",
+    "url": "https://propakistani.pk/2027/01/01/openai-fixed-a-codex-privacy-bug-but-users-may-never-know-what-it-sent/"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "IT & Intelligence Artificielle",
+    "titre": "New York : la loi RAISE sur l'IA est en vigueur",
+    "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261231"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "IT & Intelligence Artificielle",
+    "titre": "OpenAI publie 55 manuscrits de mathématiques écrits par une IA",
+    "url": "https://www.socialnews.xyz/2027/01/01/openai-posts-55-ai-written-maths-manuscripts-claiming-solutions-to-navier-stokes-riemann-and-cosmic-censorship/"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "IT & Intelligence Artificielle",
+    "titre": "Nvidia investirait 9 000 milliards de wons chez Samsung Electro-Mechanics",
+    "url": "https://nglobenews.com/en/article/us-nvidia-samsung-electro-mechanics-9-trillion-won-substrate-report-2027-01-01"
   }
 ]
